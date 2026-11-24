@@ -40,4 +40,4 @@ O que existe hoje:
 - O tocar junto escreve um registro (`[tj]`) e o reconhecimento escreve o tempo de cada inferência (`inferencia_us`), mas só quando o app roda em modo debug (`kDebugMode`, em `lib/services/tocar_junto_log.dart`). Na versão de release esses registros não saem.
 - A API Flask do backend mostra mensagens no terminal (`print`) ao carregar o modelo. Ela é uma ferramenta pra eu testar um modelo no computador e só atende o meu computador.
 
-O que o app registra, por que não tem Firebase e o que eu usaria depois da entrega está em [docs/observabilidade.md](https://github.com/imxder/ChordAI/blob/master/docs/observabilidade.md), no app (esse documento entra com o PR #44).
+O que o app registra, por que não tem Firebase e o que eu usaria depois da entrega está em [docs/observabilidade.md](https://github.com/imxder/ChordAI/blob/master/docs/observabilidade.md), no app.

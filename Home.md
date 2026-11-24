@@ -22,6 +22,5 @@ O app não tem conta, anúncio nem analytics, e não guarda dado pessoal. A [pol
 
 - App: [github.com/imxder/ChordAI](https://github.com/imxder/ChordAI)
 - Treino e exportação do modelo: [github.com/imxder/ChordAI-backend](https://github.com/imxder/ChordAI-backend)
-- Pôster: [CONFERIR] o link do PDF, que sai na sessão 17.
 
 Alexandre Salgado, Engenharia de Software, Católica SC, 2026.
