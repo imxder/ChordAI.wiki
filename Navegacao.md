@@ -45,7 +45,7 @@ flowchart TD
     Ajustes -->|Privacidade| Priv["Privacidade"]
 ```
 
-No diagrama, uma seta pra "Reconhecer" ou "Afinador" nem sempre troca de aba. Dos cards do Início, só o "Aprender acordes" troca pra aba Acordes (`onOpenChords`). Os cards "Afinador" e "Reconhecer acorde", o "Tocar músicas" e o "Afinar agora" abrem a tela por cima, com `Navigator.push` (`home_screen.dart`, `app_shell.dart` e `tuning_check_screen.dart`). Pra quem usa o app é a mesma tela, então desenhei uma seta só.
+No diagrama, uma seta para "Reconhecer" ou "Afinador" nem sempre troca de aba. Dos cards do Início, só o "Aprender acordes" troca para a aba Acordes (`onOpenChords`). Os cards "Afinador" e "Reconhecer acorde", o "Tocar músicas" e o "Afinar agora" abrem a tela por cima, com `Navigator.push` (`home_screen.dart`, `app_shell.dart` e `tuning_check_screen.dart`). Para quem usa o app é a mesma tela, então o diagrama usa uma seta só.
 
 ## No computador (Windows e Mac)
 
@@ -72,7 +72,7 @@ flowchart LR
     Lista --> Seq["Sequências"]
     C --> Reco["Reconhecimento: modelo e entrada de áudio"]
     C --> Priv["Privacidade"]
-    E --> Dlg["Diálogo pra escolher o microfone"]
+    E --> Dlg["Diálogo para escolher o microfone"]
 ```
 
-Diferenças pro celular, na [página das plataformas](Plataformas): o guia, o afinador e o reconhecer viram itens da barra, e a Entrada de áudio fica sempre à mão no pé dela.
+Diferenças para o celular, na [página das plataformas](Plataformas): o guia, o afinador e o reconhecer viram itens da barra, e a Entrada de áudio fica sempre à mão no pé dela.

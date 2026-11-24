@@ -11,7 +11,7 @@ C4Context
     Person(pessoa, "Quem está aprendendo violão", "Toca perto do aparelho")
     System(app, "ChordAI", "Escuta o violão e diz qual acorde saiu. iPhone, Android, Windows e Mac")
     System(backend, "ChordAI-backend", "Treina, avalia e exporta os modelos")
-    System_Ext(kaggle, "Kaggle", "Guitar Chords V3 e o meu dataset")
+    System_Ext(kaggle, "Kaggle", "Guitar Chords V3 e o dataset próprio")
     System_Ext(github, "GitHub Releases", "Guarda o APK, os .zip e os modelos")
 
     Rel(pessoa, app, "toca e olha o resultado")
@@ -34,10 +34,10 @@ C4Container
         Container(appflutter, "App Flutter", "Dart", "Telas, estado, serviços de áudio e as regras da prática")
         Container(modelos, "Modelos TFLite", "assets/models", "v3 e v3_meu, com a chroma dentro do arquivo")
         Container(nativa, "Biblioteca do TFLite", "blobs/", "dll no Windows e dylib no Mac. O celular não usa")
-        ContainerDb(prefs, "Preferências", "shared_preferences", "Acordes aprendidos, tema, modelo escolhido, minhas músicas")
+        ContainerDb(prefs, "Preferências", "shared_preferences", "Acordes aprendidos, tema, modelo escolhido, músicas criadas")
     }
 
-    Container_Boundary(treino, "No meu computador") {
+    Container_Boundary(treino, "No computador de desenvolvimento") {
         Container(pipeline, "Pipeline de IA", "Python, TensorFlow, librosa", "Dados, features, treino, avaliação e exportação")
     }
 
@@ -94,7 +94,7 @@ Do dado até o app:
 
 ```mermaid
 flowchart LR
-    D["Dados<br/>V3 (Kaggle) e meu dataset"] --> S["Divisão<br/>treino, validação e teste"]
+    D["Dados<br/>V3 (Kaggle) e dataset próprio"] --> S["Divisão<br/>treino, validação e teste"]
     S --> J["Janelas de 1,5 s<br/>22 050 Hz"]
     J --> A["Augmentation<br/>e classe _none"]
     A --> F["chroma_stft 8192<br/>12 × 65"]
@@ -112,4 +112,4 @@ Cada etapa, com o arquivo do backend, está em [Pipeline de IA](Pipeline-de-IA).
 - [ADR 0001](https://github.com/imxder/ChordAI/blob/master/docs/adr/0001-inferencia-no-aparelho.md): o modelo roda no aparelho, não num servidor.
 - [ADR 0002](https://github.com/imxder/ChordAI/blob/master/docs/adr/0002-dois-modelos-no-app.md): o app traz dois modelos, v3 (padrão) e v3_meu.
 - [ADR 0003](https://github.com/imxder/ChordAI/blob/master/docs/adr/0003-sem-modo-servidor.md): sem modo servidor, e sem permissão de internet.
-- O estado é um objeto global só (`appState`), porque o app é pequeno e o jeito mais curto de explicar é esse. O que eu faria num app maior está em [docs/arquitetura.md](https://github.com/imxder/ChordAI/blob/master/docs/arquitetura.md).
+- O estado é um objeto global só (`appState`), porque o app é pequeno e o jeito mais curto de explicar é esse. O que seria feito num app maior está em [docs/arquitetura.md](https://github.com/imxder/ChordAI/blob/master/docs/arquitetura.md).
