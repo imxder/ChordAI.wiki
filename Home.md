@@ -1,6 +1,6 @@
 ![ChordAI no MacBook e no iPhone](https://raw.githubusercontent.com/imxder/ChordAI/master/docs/imagens/produto-apple.png)
 
-O ChordAI é o app do meu TCC de Engenharia de Software. Quem começa no violão toca sozinho e não tem ninguém do lado pra dizer se o acorde saiu certo. No app você toca, ele escuta e diz qual acorde ouviu.
+O ChordAI é um app feito como TCC de Engenharia de Software. Quem começa no violão toca sozinho e não tem ninguém do lado para dizer se o acorde saiu certo. No app, a pessoa toca, ele escuta e diz qual acorde ouviu.
 
 O reconhecimento de acordes é a função principal. O app escuta o violão pelo microfone e mostra o acorde que ouviu, com uma rede neural (CNN 1D) que roda dentro do aparelho, sem internet.
 
@@ -10,7 +10,7 @@ O app não tem conta, anúncio nem analytics, e não guarda dado pessoal. A [pol
 
 ## Páginas
 
-- [Baixar](Baixar): o app pra Android, Windows, Mac e iPhone.
+- [Baixar](Baixar): o app para Android, Windows, Mac e iPhone.
 - [Plataformas](Plataformas): o que muda em cada uma.
 - [Requisitos](Requisitos) e [User stories](User-stories).
 - [Fluxos de uso](Fluxos-de-uso) e [Navegação](Navegacao).

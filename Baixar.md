@@ -1,4 +1,4 @@
-O ChordAI roda no Android, no Windows e no Mac, e no iPhone eu instalo pelo Mac. Ele não está em nenhuma loja de apps: o arquivo é baixado direto daqui.
+O ChordAI roda no Android, no Windows e no Mac, e no iPhone a instalação é feita pelo Mac. Ele não está em nenhuma loja de apps: o arquivo é baixado direto daqui.
 
 | Plataforma | Arquivo |
 |---|---|
@@ -21,7 +21,7 @@ Como o app não vem da Play Store, o Android pede uma confirmação a mais. É n
 4. Toque em "Instalar".
 5. Se o Play Protect avisar que não conhece o app, toque em "Mais detalhes" e depois em "Instalar mesmo assim". Ele avisa porque o app não passou pela Play Store, não porque achou algum problema.
 
-Os nomes das opções mudam um pouco de uma marca de celular pra outra. Se não achar, procure por "Instalar apps desconhecidos" nas configurações do celular e libere o navegador que você usou pra baixar. Depois de instalar, dá pra desligar de novo essa permissão. O app continua funcionando.
+Os nomes das opções mudam um pouco de uma marca de celular para outra. Se não achar, procure por "Instalar apps desconhecidos" nas configurações do celular e libere o navegador usado no download. Depois de instalar, dá para desligar de novo essa permissão. O app continua funcionando.
 
 ## Windows
 
@@ -31,27 +31,27 @@ Os nomes das opções mudam um pouco de uma marca de celular pra outra. Se não 
 4. Clique em "Mais informações". Aparecem o aplicativo (`chordai.exe`) e o fornecedor ("Fornecedor desconhecido").
 5. Clique em "Executar assim mesmo".
 
-O Windows não pede permissão de microfone por app. Ele depende da opção do sistema pros apps da área de trabalho.
+O Windows não pede permissão de microfone por app. Ele depende da opção do sistema para os apps da área de trabalho.
 
 ## Mac
 
-1. Baixe o `ChordAI-macos.zip` e arraste o `ChordAI.app` pra pasta Aplicativos. O app é universal e roda em Mac com Apple Silicon e com Intel.
-2. Na primeira vez, o Gatekeeper não deixa abrir. Eu só assino o app de forma ad-hoc, sem conta paga da Apple, então ele avisa que não consegue verificar o app.
-3. Meu Mac está em inglês, e os nomes abaixo são os que aparecem na tela dele. A janela diz *"ChordAI" Not Opened* e *Apple could not verify "ChordAI" is free of malware that may harm your Mac or compromise your privacy*. Clique em "Done".
+1. Baixe o `ChordAI-macos.zip` e arraste o `ChordAI.app` para a pasta Aplicativos. O app é universal e roda em Mac com Apple Silicon e com Intel.
+2. Na primeira vez, o Gatekeeper não deixa abrir. O app tem só a assinatura ad-hoc, sem conta paga da Apple, e por isso o Gatekeeper avisa que não consegue verificar o app.
+3. O Mac usado no teste está em inglês, e os nomes abaixo são os que aparecem na tela dele. A janela diz *"ChordAI" Not Opened* e *Apple could not verify "ChordAI" is free of malware that may harm your Mac or compromise your privacy*. Clique em "Done".
 4. Abra Ajustes do Sistema, depois Privacidade e Segurança (*Privacy & Security*), e role até *Security*.
 5. Ao lado de *"ChordAI" was blocked to protect your Mac*, clique em "Open Anyway".
 6. Na janela *Open "ChordAI"?*, clique de novo em "Open Anyway".
 
 ## iPhone
 
-Não tem pacote pra baixar. Eu instalo pelo Mac, com o iPhone no cabo, em modo release: `flutter run --release -d <id-do-iphone>`. O passo a passo está no [README do app](https://github.com/imxder/ChordAI#como-rodar). **Não use o `flutter install`**, porque ele desinstala o app antes e apaga os acordes aprendidos.
+Não tem pacote para baixar. A instalação é feita pelo Mac, com o iPhone no cabo, em modo release: `flutter run --release -d <id-do-iphone>`. O passo a passo está no [README do app](https://github.com/imxder/ChordAI#como-rodar). **Não use o `flutter install`**, porque ele desinstala o app antes e apaga os acordes aprendidos.
 
 ## Primeiro uso
 
-Na primeira vez que você abrir uma tela que escuta o violão (o afinador, por exemplo), o app pede acesso ao microfone. Sem isso ele não consegue ouvir o que você toca.
+Na primeira abertura de uma tela que escuta o violão (o afinador, por exemplo), o app pede acesso ao microfone. Sem isso ele não consegue ouvir o acorde tocado.
 
-O reconhecimento roda dentro do aparelho. Funciona sem internet, e o som não é gravado nem enviado pra lugar nenhum.
+O reconhecimento roda dentro do aparelho. Funciona sem internet, e o som não é gravado nem enviado para lugar nenhum.
 
 ## Privacidade
 
-O app não tem conta, anúncio nem analytics, e não me manda nada. Tudo que ele guarda fica no seu aparelho. Os detalhes estão na [política de privacidade](https://github.com/imxder/ChordAI/blob/master/PRIVACY.md).
+O app não tem conta, anúncio nem analytics, e não envia nada ao desenvolvedor. Tudo que ele guarda fica no aparelho. Os detalhes estão na [política de privacidade](https://github.com/imxder/ChordAI/blob/master/PRIVACY.md).
