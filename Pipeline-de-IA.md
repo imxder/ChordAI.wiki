@@ -91,6 +91,6 @@ O código é MIT, mas a licença MIT não vale para os áudios, que continuam CC
 
 A sessão `s3`, o teste do violão em outras condições, não foi gravada. Os `take02` são da mesma sessão do treino, então o número deles sai otimista.
 
-O tempo de cada leitura no celular ainda não foi medido. No computador de desenvolvimento, o `.tflite` leva 8,78 ms por janela com 1 thread (`export_report.json`).
+O tempo de cada leitura no celular ainda não foi medido. No computador de desenvolvimento, com 1 thread, o `.tflite` leva 9,02 ms por janela no v3 e 8,78 ms no v3_meu (`export_report.json` das releases `model-v3` e `model-v3-meu` do backend).
 
 O tocar junto decide em janelas de 1,5 s, então acorde que dura menos de 1 s não conta.

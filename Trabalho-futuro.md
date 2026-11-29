@@ -12,7 +12,7 @@ Trocar o idioma do app entre português, inglês e espanhol.
 
 ## O que ainda não foi medido
 
-O tempo de cada leitura no celular e a demora entre tocar o acorde e ele aparecer na tela. No computador de desenvolvimento, o `.tflite` leva 8,78 ms por janela com 1 thread (`export_report.json` do backend). No celular ainda não foi medido. O método está na seção 7 do [docs/como-funciona.md](https://github.com/imxder/ChordAI/blob/master/docs/como-funciona.md).
+O tempo de cada leitura no celular e a demora entre tocar o acorde e ele aparecer na tela. No computador de desenvolvimento, com 1 thread, o `.tflite` leva 9,02 ms por janela no v3 e 8,78 ms no v3_meu (`export_report.json` das releases `model-v3` e `model-v3-meu` do backend). No celular ainda não foi medido. O método está na seção 7 do [docs/como-funciona.md](https://github.com/imxder/ChordAI/blob/master/docs/como-funciona.md).
 
 A tolerância do tocar junto, hoje 1000 ms (`lateTolerance`, em `lib/services/play_along_engine.dart`). É uma escolha de projeto, e ainda não foi medido qual valor serve num violão de verdade. O método está na seção 7.3 do mesmo documento.
 
